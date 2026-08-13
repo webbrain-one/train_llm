@@ -1,6 +1,8 @@
+
+
 # train_llm
 
-基于 [MiniMind](https://github.com/jingyaogong/minimind) 的训练框架。4步走完预训练 → SFT → DPO 全流程。
+基于 [MiniMind](https://github.com/jingyaogong/minimind) 的训练框架。6步完成预训练 → SFT → DPO 全流程。
 
 ## 环境安装
 
